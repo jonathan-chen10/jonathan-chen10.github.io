@@ -1,3 +1,8 @@
+blockquote {
+  border-left: 3px solid gray;
+  padding-left: 15px;
+}
+
 .post-list {
   list-style: none;
   padding: 0;
